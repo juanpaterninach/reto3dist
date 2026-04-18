@@ -1,0 +1,24 @@
+global:
+  scrape_interval: 10s       # Recolectar métricas cada 10 segundos
+  evaluation_interval: 10s
+
+scrape_configs:
+  # Monitorear los contenedores Docker con cAdvisor
+  - job_name: 'cadvisor'
+    static_configs:
+      - targets: ['cadvisor:8080']
+
+  # Monitorear Prometheus mismo
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # Monitorear los nodos web directamente (health check)
+  - job_name: 'webapp'
+    dns_sd_configs:
+      - names:
+          - 'tasks.webapp'
+        type: 'A'
+        port: 3000
+    metrics_path: '/health'
+    scrape_interval: 5s

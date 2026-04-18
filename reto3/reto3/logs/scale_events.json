@@ -1,0 +1,704 @@
+[
+  {
+    "timestamp": "2026-03-30T22:53:33.441372",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 91.93,
+    "reason": "CPU 91.9% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:53:50.513325",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 95.14,
+    "reason": "CPU 95.1% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:54:10.507545",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 118.72,
+    "reason": "CPU 118.7% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:54:37.989590",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 150.33,
+    "reason": "CPU 150.3% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:55:05.523017",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 106.12,
+    "reason": "CPU 106.1% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:55:24.794568",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 103.3,
+    "reason": "CPU 103.3% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:55:42.701976",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 110.56,
+    "reason": "CPU 110.6% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:55:59.875287",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 91.82,
+    "reason": "CPU 91.8% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:56:16.192852",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 90.81,
+    "reason": "CPU 90.8% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:56:33.231417",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 96.45,
+    "reason": "CPU 96.5% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:56:50.122704",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 92.51,
+    "reason": "CPU 92.5% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:57:06.399155",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 90.48,
+    "reason": "CPU 90.5% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:57:23.371408",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 91.65,
+    "reason": "CPU 91.6% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:57:40.346310",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 96.39,
+    "reason": "CPU 96.4% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:57:56.635082",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 91.22,
+    "reason": "CPU 91.2% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:58:14.227722",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 91.3,
+    "reason": "CPU 91.3% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:58:30.572989",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 91.29,
+    "reason": "CPU 91.3% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:58:47.377461",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 90.88,
+    "reason": "CPU 90.9% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T22:59:04.245990",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 93.12,
+    "reason": "CPU 93.1% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:10:47.010973",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 92.7,
+    "reason": "CPU 92.7% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:11:08.693952",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 106.46,
+    "reason": "CPU 106.5% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:11:34.028479",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 87.75,
+    "reason": "CPU 87.8% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:12:20.230976",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 116.0,
+    "reason": "CPU 116.0% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:12:53.227194",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 103.1,
+    "reason": "CPU 103.1% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:17:17.249245",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 92.1,
+    "reason": "CPU 92.1% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:18:26.364502",
+    "type": "scale_up",
+    "from_nodes": 3,
+    "to_nodes": 4,
+    "avg_cpu_percent": 66.87,
+    "reason": "CPU 66.9% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:21:15.992536",
+    "type": "scale_down",
+    "from_nodes": 4,
+    "to_nodes": 3,
+    "avg_cpu_percent": 22.77,
+    "reason": "CPU 22.8% < umbral 40%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:21:53.271125",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 1.81,
+    "reason": "CPU 1.8% < umbral 40%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:28:01.718706",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 94.0,
+    "reason": "CPU 94.0% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:28:44.135904",
+    "type": "scale_up",
+    "from_nodes": 3,
+    "to_nodes": 4,
+    "avg_cpu_percent": 63.98,
+    "reason": "CPU 64.0% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:29:26.160458",
+    "type": "scale_down",
+    "from_nodes": 4,
+    "to_nodes": 3,
+    "avg_cpu_percent": 0.0,
+    "reason": "CPU 0.0% < umbral 40%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:30:03.578070",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 0.02,
+    "reason": "CPU 0.0% < umbral 40%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:35:13.789629",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 98.79,
+    "reason": "CPU 98.8% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:36:11.777910",
+    "type": "scale_up",
+    "from_nodes": 3,
+    "to_nodes": 4,
+    "avg_cpu_percent": 63.99,
+    "reason": "CPU 64.0% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:47:36.592282",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 95.69,
+    "reason": "CPU 95.7% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:48:29.576769",
+    "type": "scale_up",
+    "from_nodes": 3,
+    "to_nodes": 4,
+    "avg_cpu_percent": 60.46,
+    "reason": "CPU 60.5% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:49:12.766927",
+    "type": "scale_up",
+    "from_nodes": 4,
+    "to_nodes": 5,
+    "avg_cpu_percent": 69.24,
+    "reason": "CPU 69.2% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:49:55.775890",
+    "type": "scale_up",
+    "from_nodes": 4,
+    "to_nodes": 5,
+    "avg_cpu_percent": 68.71,
+    "reason": "CPU 68.7% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:50:15.680740",
+    "type": "scale_up",
+    "from_nodes": 4,
+    "to_nodes": 5,
+    "avg_cpu_percent": 68.44,
+    "reason": "CPU 68.4% > umbral 60%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:51:34.914309",
+    "type": "scale_down",
+    "from_nodes": 4,
+    "to_nodes": 3,
+    "avg_cpu_percent": 24.15,
+    "reason": "CPU 24.2% < umbral 40%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-30T23:52:13.027659",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 0.0,
+    "reason": "CPU 0.0% < umbral 40%",
+    "config": {
+      "cpu_base": 50.0,
+      "cpu_margin": 10.0,
+      "min_nodes": 2,
+      "max_nodes": 6
+    }
+  },
+  {
+    "timestamp": "2026-03-31T00:03:03.909781",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 94.09,
+    "reason": "CPU 94.1% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T00:03:50.344599",
+    "type": "scale_up",
+    "from_nodes": 3,
+    "to_nodes": 4,
+    "avg_cpu_percent": 114.33,
+    "reason": "CPU 114.3% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T00:04:46.993802",
+    "type": "scale_up",
+    "from_nodes": 4,
+    "to_nodes": 5,
+    "avg_cpu_percent": 68.03,
+    "reason": "CPU 68.0% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T00:06:41.299171",
+    "type": "scale_down",
+    "from_nodes": 5,
+    "to_nodes": 4,
+    "avg_cpu_percent": 37.08,
+    "reason": "CPU 37.1% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-03-31T00:07:25.409147",
+    "type": "scale_down",
+    "from_nodes": 4,
+    "to_nodes": 3,
+    "avg_cpu_percent": 24.17,
+    "reason": "CPU 24.2% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-03-31T00:08:04.752098",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 0.0,
+    "reason": "CPU 0.0% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-03-31T19:47:02.322410",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 94.35,
+    "reason": "CPU 94.3% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T19:47:54.590943",
+    "type": "scale_up",
+    "from_nodes": 3,
+    "to_nodes": 4,
+    "avg_cpu_percent": 76.24,
+    "reason": "CPU 76.2% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T19:48:45.625271",
+    "type": "scale_up",
+    "from_nodes": 4,
+    "to_nodes": 5,
+    "avg_cpu_percent": 68.16,
+    "reason": "CPU 68.2% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T19:50:37.955531",
+    "type": "scale_down",
+    "from_nodes": 5,
+    "to_nodes": 4,
+    "avg_cpu_percent": 18.24,
+    "reason": "CPU 18.2% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-03-31T19:51:21.515280",
+    "type": "scale_down",
+    "from_nodes": 4,
+    "to_nodes": 3,
+    "avg_cpu_percent": 1.51,
+    "reason": "CPU 1.5% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-03-31T19:52:02.291604",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 0.01,
+    "reason": "CPU 0.0% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-03-31T21:24:29.943837",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 267.17,
+    "reason": "CPU 267.2% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-03-31T21:25:18.995126",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 8.11,
+    "reason": "CPU 8.1% < umbral 40%"
+  },
+  {
+    "timestamp": "2026-04-17T19:36:58.330770",
+    "type": "scale_up",
+    "from_nodes": 2,
+    "to_nodes": 3,
+    "avg_cpu_percent": 216.04,
+    "reason": "CPU 216.0% > umbral 60%"
+  },
+  {
+    "timestamp": "2026-04-17T19:37:43.570436",
+    "type": "scale_down",
+    "from_nodes": 3,
+    "to_nodes": 2,
+    "avg_cpu_percent": 2.76,
+    "reason": "CPU 2.8% < umbral 40%"
+  }
+]

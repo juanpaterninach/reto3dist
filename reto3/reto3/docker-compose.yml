@@ -1,0 +1,119 @@
+services:
+
+  nginx:
+    build:
+      context: ./nginx
+    container_name: acme_balancer
+    ports:
+      - "80:80"
+    depends_on:
+      - webapp1
+      - webapp2
+    restart: unless-stopped
+    networks:
+      - acme_net
+
+  webapp1:
+    build:
+      context: ./webapp
+    image: acme_webapp:latest
+    container_name: reto3-webapp-1
+    environment:
+      - PORT=3000
+      - NODE_ID=nodo1
+    expose:
+      - "3000"
+    restart: unless-stopped
+    networks:
+      - acme_net
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  webapp2:
+    build:
+      context: ./webapp
+    image: acme_webapp:latest
+    container_name: reto3-webapp-2
+    environment:
+      - PORT=3000
+      - NODE_ID=nodo2
+    expose:
+      - "3000"
+    restart: unless-stopped
+    networks:
+      - acme_net
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  autoscaler:
+    build:
+      context: ./autoscaler
+    container_name: acme_autoscaler
+    environment:
+      - CPU_BASE=50
+      - CPU_MARGIN=10
+      - MIN_NODES=2
+      - MAX_NODES=6
+      - CHECK_INTERVAL=15
+      - COOLDOWN=30
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./logs:/app/logs
+    depends_on:
+      - webapp1
+      - webapp2
+    restart: unless-stopped
+    networks:
+      - acme_net
+
+  cadvisor:
+    image: gcr.io/cadvisor/cadvisor:latest
+    container_name: acme_cadvisor
+    ports:
+      - "8080:8080"
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:rw
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+    restart: unless-stopped
+    networks:
+      - acme_net
+    privileged: true
+
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: acme_prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.enable-lifecycle'
+    restart: unless-stopped
+    networks:
+      - acme_net
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: acme_grafana
+    ports:
+      - "3001:3000"
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=acme2026
+    restart: unless-stopped
+    networks:
+      - acme_net
+
+networks:
+  acme_net:
+    driver: bridge
